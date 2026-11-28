@@ -259,13 +259,16 @@
         "date",
         "time"
       ],
-      "status": "designata",
-      "status_text": "Gara designata: la designazione è visibile",
+      "status": "ufficioso",
+      "status_text": "Risultato ufficioso",
       "referees": [
         "MILIA LUCA di SESTU (CA)",
         "PACINI ALBERTO di CARBONIA (SU)"
       ],
-      "score": null,
+      "score": {
+        "home": 68,
+        "away": 62
+      },
       "sanctions": [],
       "fip_opponent": "BASKET SULCISPES"
     },
@@ -1411,8 +1414,11 @@
           "away": "BASKET ASSEMINI BLACK",
           "date": "2026-11-28",
           "time": "19:00",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 68,
+            "away": 62
+          },
           "referees": [
             "MILIA LUCA di SESTU (CA)",
             "PACINI ALBERTO di CARBONIA (SU)"
@@ -1425,8 +1431,11 @@
           "away": "A.S.D. BETA",
           "date": "2026-11-28",
           "time": "19:00",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 78,
+            "away": 27
+          },
           "referees": [
             "COCCO MATTIA di QUARTU SANT'ELENA (CA)",
             "SUSMEL RICCARDO di SELARGIUS (CA)"
@@ -1469,8 +1478,11 @@
           "away": "POL. MADAS SILIQUA",
           "date": "2026-11-28",
           "time": "20:45",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 65,
+            "away": 53
+          },
           "referees": [
             "CARRUS FABIO di SELARGIUS (CA)",
             "SCHIRRU SABRINA di CAGLIARI (CA)"
@@ -2622,5 +2634,5 @@
   "notices": [],
   "logos": {},
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85793&codice_ar=1&giornata=1",
-  "updated_at": "2026-11-28T16:57:53+00:00"
+  "updated_at": "2026-11-28T22:15:41+00:00"
 }

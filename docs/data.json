@@ -1450,7 +1450,8 @@
           "status": "designata",
           "score": null,
           "referees": [
-            "FARCI DANIELE di CAGLIARI (CA)"
+            "FIORIN GIANMARCO di CABRAS (OR)",
+            "ATZENI GIANLUCA di ARBUS (SU)"
           ],
           "sanctions": []
         },
@@ -2638,5 +2639,5 @@
   "notices": [],
   "logos": {},
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85793&codice_ar=1&giornata=1",
-  "updated_at": "2026-11-29T13:30:59+00:00"
+  "updated_at": "2026-11-30T08:38:07+00:00"
 }

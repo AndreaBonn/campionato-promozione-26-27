@@ -297,7 +297,7 @@
       "status_text": "Gara designata: la designazione è visibile",
       "referees": [
         "PUTZULU ALBERTO di QUARTU SANT'ELENA (CA)",
-        "ATZENI GIANLUCA di ARBUS (SU)"
+        "COCCO ALESSANDRO di QUARTU SANT'ELENA (CA)"
       ],
       "score": null,
       "sanctions": [],
@@ -1194,8 +1194,8 @@
           "n": 861,
           "home": "BASKET SETTIMO 2023",
           "away": "A.S.D. BETA",
-          "date": "2026-11-14",
-          "time": "19:30",
+          "date": "2026-12-15",
+          "time": "20:30",
           "status": "non-designata",
           "score": null,
           "referees": [],
@@ -1434,7 +1434,7 @@
           "away": "A.S.D. BETA",
           "date": "2026-11-28",
           "time": "19:00",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 78,
             "away": 27
@@ -1450,7 +1450,7 @@
           "away": "CALASETTA BASKET",
           "date": "2026-11-30",
           "time": "20:30",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 54,
             "away": 74
@@ -1484,7 +1484,7 @@
           "away": "POL. MADAS SILIQUA",
           "date": "2026-11-28",
           "time": "20:45",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 65,
             "away": 53
@@ -1524,6 +1524,7 @@
           "status": "designata",
           "score": null,
           "referees": [
+            "MONTISCI SALVATORE di SANT'ANDREA FRIUS (SU)",
             "BELTRAMINI ROBERTO di CAPOTERRA (CA)"
           ],
           "sanctions": []
@@ -1557,14 +1558,11 @@
           "n": 883,
           "home": "A.S.D. BETA",
           "away": "CAGLIARI BASKET",
-          "date": "2026-12-03",
+          "date": "2026-12-17",
           "time": "20:45",
-          "status": "designata",
+          "status": "non-designata",
           "score": null,
-          "referees": [
-            "FRAU DAVIDE di MONSERRATO (CA)",
-            "CARRUS FABIO di SELARGIUS (CA)"
-          ],
+          "referees": [],
           "sanctions": []
         },
         {
@@ -1577,7 +1575,7 @@
           "score": null,
           "referees": [
             "PUTZULU ALBERTO di QUARTU SANT'ELENA (CA)",
-            "ATZENI GIANLUCA di ARBUS (SU)"
+            "COCCO ALESSANDRO di QUARTU SANT'ELENA (CA)"
           ],
           "sanctions": []
         }
@@ -1714,7 +1712,7 @@
           "home": "CALASETTA BASKET",
           "away": "C.G.P. CARLOFORTE",
           "date": "2026-12-20",
-          "time": "20:00",
+          "time": "18:30",
           "status": "non-designata",
           "score": null,
           "referees": [],
@@ -1775,7 +1773,7 @@
           "home": "CALASETTA BASKET",
           "away": "BASKET SULCISPES",
           "date": "2026-12-10",
-          "time": "20:30",
+          "time": "21:00",
           "status": "designata-nonvisibile",
           "score": null,
           "referees": [],
@@ -2541,15 +2539,25 @@
     {
       "position": 2,
       "team": "C.G.P. CARLOFORTE",
-      "points": 10,
-      "played": 6,
-      "won": 5,
+      "points": 12,
+      "played": 7,
+      "won": 6,
       "lost": 1,
-      "points_for": 434,
-      "points_against": 347
+      "points_for": 512,
+      "points_against": 374
     },
     {
       "position": 3,
+      "team": "CAGLIARI BASKET",
+      "points": 8,
+      "played": 7,
+      "won": 4,
+      "lost": 3,
+      "points_for": 455,
+      "points_against": 414
+    },
+    {
+      "position": 4,
       "team": "BASKET ASSEMINI BLACK",
       "points": 8,
       "played": 5,
@@ -2557,16 +2565,6 @@
       "lost": 1,
       "points_for": 369,
       "points_against": 298
-    },
-    {
-      "position": 4,
-      "team": "BASKET IGLESIAS",
-      "points": 8,
-      "played": 7,
-      "won": 4,
-      "lost": 3,
-      "points_for": 505,
-      "points_against": 466
     },
     {
       "position": 5,
@@ -2580,23 +2578,23 @@
     },
     {
       "position": 6,
-      "team": "CAGLIARI BASKET",
-      "points": 6,
-      "played": 6,
-      "won": 3,
+      "team": "CALASETTA BASKET",
+      "points": 8,
+      "played": 7,
+      "won": 4,
       "lost": 3,
-      "points_for": 390,
-      "points_against": 361
+      "points_for": 427,
+      "points_against": 466
     },
     {
       "position": 7,
-      "team": "CALASETTA BASKET",
-      "points": 6,
-      "played": 6,
-      "won": 3,
+      "team": "BASKET IGLESIAS",
+      "points": 8,
+      "played": 7,
+      "won": 4,
       "lost": 3,
-      "points_for": 353,
-      "points_against": 412
+      "points_for": 505,
+      "points_against": 466
     },
     {
       "position": 8,
@@ -2622,35 +2620,35 @@
       "position": 10,
       "team": "SCUOLA BASKET CARBONIA",
       "points": 2,
-      "played": 5,
+      "played": 6,
       "won": 1,
-      "lost": 4,
-      "points_for": 319,
-      "points_against": 338
+      "lost": 5,
+      "points_for": 373,
+      "points_against": 412
     },
     {
       "position": 11,
       "team": "POL. MADAS SILIQUA",
       "points": 2,
-      "played": 5,
+      "played": 6,
       "won": 1,
-      "lost": 4,
-      "points_for": 278,
-      "points_against": 356
+      "lost": 5,
+      "points_for": 331,
+      "points_against": 421
     },
     {
       "position": 12,
       "team": "A.S.D. BETA",
       "points": 0,
-      "played": 5,
+      "played": 6,
       "won": 0,
-      "lost": 5,
-      "points_for": 247,
-      "points_against": 402
+      "lost": 6,
+      "points_for": 274,
+      "points_against": 480
     }
   ],
   "notices": [],
   "logos": {},
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85793&codice_ar=1&giornata=1",
-  "updated_at": "2026-12-01T22:48:11+00:00"
+  "updated_at": "2026-12-02T13:18:01+00:00"
 }

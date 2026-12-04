@@ -1515,8 +1515,11 @@
           "away": "BASKET SULCISPES",
           "date": "2026-12-04",
           "time": "20:45",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 42,
+            "away": 75
+          },
           "referees": [
             "FARCI DANIELE di CAGLIARI (CA)",
             "FIORIN GIANMARCO di CABRAS (OR)"
@@ -1554,8 +1557,11 @@
           "away": "SINNAI BASKET",
           "date": "2026-12-04",
           "time": "20:45",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 58,
+            "away": 68
+          },
           "referees": [
             "COCCO MATTIA di QUARTU SANT'ELENA (CA)",
             "SADDI NICOLA di QUARTU SANT'ELENA (CA)"
@@ -2658,5 +2664,5 @@
   "notices": [],
   "logos": {},
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85793&codice_ar=1&giornata=1",
-  "updated_at": "2026-12-04T09:19:11+00:00"
+  "updated_at": "2026-12-04T22:45:59+00:00"
 }

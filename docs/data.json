@@ -1622,9 +1622,11 @@
           "away": "BASKET SETTIMO 2023",
           "date": "2026-12-10",
           "time": "21:00",
-          "status": "designata-nonvisibile",
+          "status": "designata",
           "score": null,
-          "referees": [],
+          "referees": [
+            "FARCI DANIELE di CAGLIARI (CA)"
+          ],
           "sanctions": []
         },
         {
@@ -1788,9 +1790,12 @@
           "away": "BASKET SULCISPES",
           "date": "2026-12-10",
           "time": "21:00",
-          "status": "designata-nonvisibile",
+          "status": "designata",
           "score": null,
-          "referees": [],
+          "referees": [
+            "ZARA MASSIMO di ORISTANO (OR)",
+            "MILIA LUCA di SESTU (CA)"
+          ],
           "sanctions": []
         },
         {
@@ -2664,5 +2669,5 @@
   "notices": [],
   "logos": {},
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85793&codice_ar=1&giornata=1",
-  "updated_at": "2026-12-04T22:45:59+00:00"
+  "updated_at": "2026-12-05T17:17:45+00:00"
 }

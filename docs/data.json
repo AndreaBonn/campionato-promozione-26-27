@@ -270,8 +270,8 @@
         "away": 62
       },
       "sanctions": [
-        "soc. A.DIL. BASKET ASSEMINI:ALESSANDRO PISANU deplorazione per comportamento irriguardoso nei confronti di un avversario [art. 33,3/1a RG]",
         "soc. GSD BASKET SULCISPES:MATTEO FAGGIANO deplorazione per comportamento irriguardoso nei confronti di un avversario [art. 33,3/1a RG]",
+        "soc. A.DIL. BASKET ASSEMINI:ALESSANDRO PISANU deplorazione per comportamento irriguardoso nei confronti di un avversario [art. 33,3/1a RG]",
         "soc. GSD BASKET SULCISPES:MANUNZA ROBERTA (Vice Presidente) inibizione determinata dal 02/12/2026 al 08/12/2026 per comportamento offensivo nei confronti di un giocatore avversario, tenuto al termine della gara [art. 35 RG]"
       ],
       "fip_opponent": "BASKET SULCISPES"
@@ -1434,8 +1434,8 @@
             "PACINI ALBERTO di CARBONIA (SU)"
           ],
           "sanctions": [
-            "soc. A.DIL. BASKET ASSEMINI:ALESSANDRO PISANU deplorazione per comportamento irriguardoso nei confronti di un avversario [art. 33,3/1a RG]",
             "soc. GSD BASKET SULCISPES:MATTEO FAGGIANO deplorazione per comportamento irriguardoso nei confronti di un avversario [art. 33,3/1a RG]",
+            "soc. A.DIL. BASKET ASSEMINI:ALESSANDRO PISANU deplorazione per comportamento irriguardoso nei confronti di un avversario [art. 33,3/1a RG]",
             "soc. GSD BASKET SULCISPES:MANUNZA ROBERTA (Vice Presidente) inibizione determinata dal 02/12/2026 al 08/12/2026 per comportamento offensivo nei confronti di un giocatore avversario, tenuto al termine della gara [art. 35 RG]"
           ]
         },
@@ -2681,5 +2681,5 @@
   "notices": [],
   "logos": {},
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85793&codice_ar=1&giornata=1",
-  "updated_at": "2026-12-06T22:30:24+00:00"
+  "updated_at": "2026-12-07T08:29:31+00:00"
 }

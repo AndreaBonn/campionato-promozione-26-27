@@ -2785,7 +2785,7 @@
     },
     "871": {
       "round": "A7",
-      "status": "partial",
+      "status": "incomplete",
       "fip_score": {
         "home": 68,
         "away": 61
@@ -2802,5 +2802,5 @@
       }
     }
   },
-  "updated_at": "2026-12-06T01:46:32+00:00"
+  "updated_at": "2026-12-07T03:49:07+00:00"
 }

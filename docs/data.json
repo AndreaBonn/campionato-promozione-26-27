@@ -1087,9 +1087,9 @@
             "SOLINAS RICCARDO di SESTU (CA)"
           ],
           "sanctions": [
+            "soc. A.S.D. S.S.D. CALASETTA BASKET:CASULA MARCO inibizione determinata dal 03/11/2026 al 09/11/2026 per comportamento non regolamentare, tenuto dagli spalti, nei confronti degli arbitri [art. 35,1c RG]",
             "soc. A.S.D. S.S.D. CALASETTA BASKET:CARLO FONTANA deplorazione per proteste avverso decisioni arbitrali con conseguente espulsione [art. 32,3 RG]",
-            "soc. A.S.D. S.S.D. CALASETTA BASKET:NICOLO' SERRENTI squalifica per 2 gare per comportamento offensivo e minaccioso nei confronti di un giocatore avversario e nei confronti del primo arbitro [art. 33,1/1b RG, art. 33,1/1c RG]",
-            "soc. A.S.D. S.S.D. CALASETTA BASKET:CASULA MARCO inibizione determinata dal 03/11/2026 al 09/11/2026 per comportamento non regolamentare, tenuto dagli spalti, nei confronti degli arbitri [art. 35,1c RG]"
+            "soc. A.S.D. S.S.D. CALASETTA BASKET:NICOLO' SERRENTI squalifica per 2 gare per comportamento offensivo e minaccioso nei confronti di un giocatore avversario e nei confronti del primo arbitro [art. 33,1/1b RG, art. 33,1/1c RG]"
           ]
         }
       ],
@@ -1206,9 +1206,12 @@
           "away": "A.S.D. BETA",
           "date": "2026-12-15",
           "time": "20:30",
-          "status": "designata-nonvisibile",
+          "status": "designata",
           "score": null,
-          "referees": [],
+          "referees": [
+            "FRAU DAVIDE di MONSERRATO (CA)",
+            "FARCI DANIELE di CAGLIARI (CA)"
+          ],
           "sanctions": []
         },
         {
@@ -1636,8 +1639,11 @@
           "away": "BASKET SETTIMO 2023",
           "date": "2026-12-10",
           "time": "21:00",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 49,
+            "away": 70
+          },
           "referees": [
             "MONTISCI SALVATORE di SANT'ANDREA FRIUS (SU)",
             "FARCI DANIELE di CAGLIARI (CA)"
@@ -1813,8 +1819,11 @@
           "away": "BASKET SULCISPES",
           "date": "2026-12-10",
           "time": "21:00",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 64,
+            "away": 52
+          },
           "referees": [
             "ZARA MASSIMO di ORISTANO (OR)",
             "MILIA LUCA di SESTU (CA)"
@@ -2692,5 +2701,5 @@
   "notices": [],
   "logos": {},
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85793&codice_ar=1&giornata=1",
-  "updated_at": "2026-12-10T05:58:08+00:00"
+  "updated_at": "2026-12-11T05:58:21+00:00"
 }

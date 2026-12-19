@@ -365,13 +365,16 @@
         }
       },
       "changes": [],
-      "status": "designata",
-      "status_text": "Gara designata: la designazione è visibile",
+      "status": "ufficioso",
+      "status_text": "Risultato ufficioso",
       "referees": [
         "SCHIRRU SABRINA di CAGLIARI (CA)",
         "SOLINAS RICCARDO di SESTU (CA)"
       ],
-      "score": null,
+      "score": {
+        "home": 68,
+        "away": 65
+      },
       "sanctions": [],
       "fip_opponent": "BASKET ASSEMINI WHITE"
     },
@@ -1792,8 +1795,11 @@
           "away": "BASKET ASSEMINI WHITE",
           "date": "2026-12-19",
           "time": "18:00",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 68,
+            "away": 65
+          },
           "referees": [
             "SCHIRRU SABRINA di CAGLIARI (CA)",
             "SOLINAS RICCARDO di SESTU (CA)"
@@ -2758,5 +2764,5 @@
   "notices": [],
   "logos": {},
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85793&codice_ar=1&giornata=1",
-  "updated_at": "2026-12-18T23:55:24+00:00"
+  "updated_at": "2026-12-19T19:20:04+00:00"
 }

@@ -12,7 +12,7 @@ Pagina web con le 22 partite del Basket Assemini Black nella Divisione Regionale
 
 La pagina è pubblicata su **https://andreabonn.github.io/campionato-promozione-26-27/** e si può installare sul telefono come app.
 
-Un job di GitHub Actions legge le pagine dei risultati di fip.it ogni 4 ore, e ogni ora dalle 17 a mezzanotte, perché la DR2 gioca anche nei giorni feriali. A ogni lettura aggiorna:
+Un job di GitHub Actions legge le pagine dei risultati di fip.it ogni 4 ore. A ogni lettura aggiorna:
 
 - giorno, ora e campo di ogni gara, segnalando cosa è cambiato rispetto al calendario ufficiale (Comunicato Ufficiale n. 11 del 05/10/2026);
 - gli arbitri, appena la FIP li pubblica;
@@ -157,7 +157,6 @@ Un solo workflow, `.github/workflows/sync-fip.yml`, parte a ogni push su `main`,
 | Quando | Cron (UTC) |
 |---|---|
 | Ogni 4 ore | `17 */4 * * *` |
-| Ogni giorno, ogni ora dalle 17 a mezzanotte ora italiana | `47 15-23 * * *` |
 
 Ha tre job:
 

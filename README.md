@@ -12,7 +12,7 @@ A web page with the 22 games of Basket Assemini Black in the Sardinian Divisione
 
 The page is published at **https://andreabonn.github.io/campionato-promozione-26-27/** and can be installed on a phone as an app. Its text is in Italian.
 
-A GitHub Actions job reads the fip.it results pages every 4 hours, and every hour from 17:00 to midnight Italian time, because DR2 games are also played on weekday evenings. Each run updates:
+A GitHub Actions job reads the fip.it results pages every 4 hours. Each run updates:
 
 - date, time and venue of every game, flagging what changed compared with the official calendar (Comunicato Ufficiale n. 11 of 05/10/2026);
 - referees, as soon as FIP publishes them;
@@ -157,7 +157,6 @@ A single workflow, `.github/workflows/sync-fip.yml`, runs on every push to `main
 | When | Cron (UTC) |
 |---|---|
 | Every 4 hours | `17 */4 * * *` |
-| Every day, every hour from 17:00 to midnight Italian time | `47 15-23 * * *` |
 
 It has three jobs:
 

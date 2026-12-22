@@ -6,7 +6,7 @@
       "home": "A.S.D. Beta",
       "away": "Basket Assemini Black",
       "is_home": false,
-      "date": "2027-06-30",
+      "date": "2027-01-04",
       "time": "20:45",
       "venue": {
         "name": "Palestra I.T.I.S. \"Giua\"",
@@ -20,7 +20,9 @@
           "address": "Via Montecassino, Cagliari"
         }
       },
-      "changes": [],
+      "changes": [
+        "date"
+      ],
       "status": "non-designata",
       "status_text": "Gara non ancora designata",
       "referees": [],
@@ -753,7 +755,7 @@
           "n": 834,
           "home": "A.S.D. BETA",
           "away": "BASKET ASSEMINI BLACK",
-          "date": "2027-06-30",
+          "date": "2027-01-04",
           "time": "20:45",
           "status": "non-designata",
           "score": null,
@@ -1774,7 +1776,8 @@
             "away": 79
           },
           "referees": [
-            "FARCI DANIELE di CAGLIARI (CA)"
+            "FARCI DANIELE di CAGLIARI (CA)",
+            "COCCO MATTIA di QUARTU SANT'ELENA (CA)"
           ],
           "sanctions": []
         },
@@ -2773,5 +2776,5 @@
   "notices": [],
   "logos": {},
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85793&codice_ar=1&giornata=1",
-  "updated_at": "2026-12-21T22:45:47+00:00"
+  "updated_at": "2026-12-22T19:27:04+00:00"
 }

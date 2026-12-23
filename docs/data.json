@@ -367,14 +367,14 @@
         }
       },
       "changes": [],
-      "status": "ufficioso",
-      "status_text": "Risultato ufficioso",
+      "status": "omologata",
+      "status_text": "",
       "referees": [
         "SCHIRRU SABRINA di CAGLIARI (CA)",
         "SOLINAS RICCARDO di SESTU (CA)"
       ],
       "score": {
-        "home": 68,
+        "home": 689,
         "away": 65
       },
       "sanctions": [],
@@ -723,7 +723,7 @@
           "away": "SINNAI BASKET",
           "date": "2026-12-18",
           "time": "20:45",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 71,
             "away": 83
@@ -1223,7 +1223,7 @@
           "away": "A.S.D. BETA",
           "date": "2026-12-15",
           "time": "20:45",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 68,
             "away": 55
@@ -1608,7 +1608,7 @@
           "away": "CAGLIARI BASKET",
           "date": "2026-12-17",
           "time": "20:45",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 43,
             "away": 56
@@ -1733,7 +1733,7 @@
           "away": "SCUOLA BASKET CARBONIA",
           "date": "2026-12-16",
           "time": "19:00",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 93,
             "away": 78
@@ -1756,8 +1756,11 @@
           "away": "POL. MADAS SILIQUA",
           "date": "2026-12-22",
           "time": "20:45",
-          "status": "designata",
-          "score": null,
+          "status": "ufficioso",
+          "score": {
+            "home": 43,
+            "away": 74
+          },
           "referees": [
             "MILIA LUCA di SESTU (CA)",
             "MONTISCI SALVATORE di SANT'ANDREA FRIUS (SU)"
@@ -1770,7 +1773,7 @@
           "away": "SINNAI BASKET",
           "date": "2026-12-21",
           "time": "20:30",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 61,
             "away": 79
@@ -1787,7 +1790,7 @@
           "away": "CAGLIARI BASKET",
           "date": "2026-12-20",
           "time": "18:00",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 73,
             "away": 56
@@ -1804,9 +1807,9 @@
           "away": "BASKET ASSEMINI WHITE",
           "date": "2026-12-19",
           "time": "18:00",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
-            "home": 68,
+            "home": 689,
             "away": 65
           },
           "referees": [
@@ -1821,7 +1824,7 @@
           "away": "C.G.P. CARLOFORTE",
           "date": "2026-12-21",
           "time": "19:00",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 51,
             "away": 65
@@ -1838,7 +1841,7 @@
           "away": "BASKET SULCISPES",
           "date": "2026-12-18",
           "time": "20:30",
-          "status": "ufficioso",
+          "status": "omologata",
           "score": {
             "home": 69,
             "away": 64
@@ -2655,126 +2658,126 @@
     {
       "position": 1,
       "team": "SINNAI BASKET",
-      "points": 16,
-      "played": 8,
-      "won": 8,
+      "points": 20,
+      "played": 10,
+      "won": 10,
       "lost": 0,
-      "points_for": 618,
-      "points_against": 386
+      "points_for": 780,
+      "points_against": 518
     },
     {
       "position": 2,
       "team": "C.G.P. CARLOFORTE",
-      "points": 14,
-      "played": 8,
-      "won": 7,
+      "points": 18,
+      "played": 10,
+      "won": 9,
       "lost": 1,
-      "points_for": 587,
-      "points_against": 436
+      "points_for": 745,
+      "points_against": 565
     },
     {
       "position": 3,
-      "team": "CALASETTA BASKET",
+      "team": "CAGLIARI BASKET",
       "points": 12,
       "played": 10,
       "won": 6,
       "lost": 4,
-      "points_for": 603,
-      "points_against": 658
+      "points_for": 633,
+      "points_against": 579
     },
     {
       "position": 4,
-      "team": "BASKET ASSEMINI WHITE",
-      "points": 10,
-      "played": 9,
-      "won": 5,
+      "team": "BASKET ASSEMINI BLACK",
+      "points": 12,
+      "played": 10,
+      "won": 6,
       "lost": 4,
-      "points_for": 572,
-      "points_against": 605
+      "points_for": 1309,
+      "points_against": 619
     },
     {
       "position": 5,
-      "team": "CAGLIARI BASKET",
-      "points": 10,
-      "played": 8,
-      "won": 5,
-      "lost": 3,
-      "points_for": 521,
-      "points_against": 463
+      "team": "CALASETTA BASKET",
+      "points": 12,
+      "played": 11,
+      "won": 6,
+      "lost": 5,
+      "points_for": 654,
+      "points_against": 723
     },
     {
       "position": 6,
-      "team": "BASKET ASSEMINI BLACK",
-      "points": 10,
-      "played": 9,
-      "won": 5,
-      "lost": 4,
-      "points_for": 620,
-      "points_against": 554
+      "team": "BASKET IGLESIAS",
+      "points": 12,
+      "played": 11,
+      "won": 6,
+      "lost": 5,
+      "points_for": 758,
+      "points_against": 747
     },
     {
       "position": 7,
-      "team": "BASKET IGLESIAS",
+      "team": "BASKET ASSEMINI WHITE",
       "points": 10,
       "played": 10,
       "won": 5,
       "lost": 5,
-      "points_for": 689,
-      "points_against": 683
+      "points_for": 637,
+      "points_against": 1294
     },
     {
       "position": 8,
-      "team": "BASKET SULCISPES",
+      "team": "BASKET SETTIMO 2023",
       "points": 8,
-      "played": 8,
+      "played": 9,
       "won": 4,
-      "lost": 4,
-      "points_for": 465,
-      "points_against": 466
+      "lost": 5,
+      "points_for": 561,
+      "points_against": 547
     },
     {
       "position": 9,
-      "team": "BASKET SETTIMO 2023",
-      "points": 4,
-      "played": 7,
-      "won": 2,
+      "team": "BASKET SULCISPES",
+      "points": 8,
+      "played": 9,
+      "won": 4,
       "lost": 5,
-      "points_for": 420,
-      "points_against": 436
+      "points_for": 529,
+      "points_against": 535
     },
     {
       "position": 10,
       "team": "SCUOLA BASKET CARBONIA",
       "points": 2,
-      "played": 6,
+      "played": 8,
       "won": 1,
-      "lost": 5,
-      "points_for": 373,
-      "points_against": 412
+      "lost": 7,
+      "points_for": 512,
+      "points_against": 584
     },
     {
       "position": 11,
       "team": "POL. MADAS SILIQUA",
       "points": 2,
-      "played": 8,
+      "played": 9,
       "won": 1,
-      "lost": 7,
-      "points_for": 445,
-      "points_against": 571
+      "lost": 8,
+      "points_for": 516,
+      "points_against": 654
     },
     {
       "position": 12,
       "team": "A.S.D. BETA",
       "points": 0,
-      "played": 7,
+      "played": 9,
       "won": 0,
-      "lost": 7,
-      "points_for": 304,
-      "points_against": 547
+      "lost": 9,
+      "points_for": 402,
+      "points_against": 671
     }
   ],
   "notices": [],
   "logos": {},
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85793&codice_ar=1&giornata=1",
-  "updated_at": "2026-12-22T19:27:04+00:00"
+  "updated_at": "2026-12-23T11:36:39+00:00"
 }

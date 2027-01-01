@@ -1064,9 +1064,12 @@
           "away": "C.G.P. CARLOFORTE",
           "date": "2027-01-06",
           "time": "18:30",
-          "status": "non-designata",
+          "status": "designata",
           "score": null,
-          "referees": [],
+          "referees": [
+            "COCCO ALESSANDRO di QUARTU SANT'ELENA (CA)",
+            "ATZENI GIANLUCA di ARBUS (SU)"
+          ],
           "sanctions": []
         },
         {
@@ -1862,7 +1865,7 @@
           "away": "CAGLIARI BASKET",
           "date": "2027-01-08",
           "time": "20:30",
-          "status": "non-designata",
+          "status": "designata-nonvisibile",
           "score": null,
           "referees": [],
           "sanctions": []
@@ -2777,5 +2780,5 @@
   "notices": [],
   "logos": {},
   "fip_url": "https://fip.it/risultati/?group=campionati-regionali&regione_codice=SA&comitato_codice=RSA&sesso=M&codice_campionato=PM&codice_fase=1&codice_girone=85793&codice_ar=1&giornata=1",
-  "updated_at": "2026-12-31T06:43:02+00:00"
+  "updated_at": "2027-01-01T12:56:33+00:00"
 }
